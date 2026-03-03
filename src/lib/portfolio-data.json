@@ -1,0 +1,1448 @@
+{
+  "projects": [
+    {
+      "slug": "dobsdsegns",
+      "title": "Dobs Designs",
+      "category": "Branding",
+      "description": "A series of designs for our brand.",
+      "longDescription": "This section includes different designs to showcase our brand and services inorder to reach out to our clinets and any other business that would be interestsed in our services.",
+      "coverImage": {
+        "id": "branding-1-cover",
+        "description": "Abstract orange and black branding cover",
+        "imageUrl": "/images/dobs/new-month-nov-1.png",
+        "imageHint": "abstract branding"
+      },
+      "designs": [
+        {
+          "id": "branding-1-design-1",
+          "description": "Business card design",
+          "imageUrl": "/images/dobs/appreciation.png",
+          "imageHint": "business card"
+        },
+        {
+          "id": "branding-1-design-2",
+          "description": "Brand logo on a wall",
+          "imageUrl": "/images/dobs/elevate-your-brand.jpg",
+          "imageHint": "logo wall"
+        },
+        {
+          "id": "branding-1-design-3",
+          "description": "Stationery set with brand colors",
+          "imageUrl": "/images/dobs/black-friday.png",
+          "imageHint": "stationery design"
+        },
+        {
+          "id": "branding-1-design-4",
+          "description": "Stationery set with brand colors",
+          "imageUrl": "/images/dobs/lets-start.png",
+          "imageHint": "stationery design"
+        },
+        {
+          "id": "branding-1-design-5",
+          "description": "Stationery set with brand colors",
+          "imageUrl": "/images/dobs/New-Week-august.jpg",
+          "imageHint": "stationery design"
+        },
+        {
+          "id": "branding-1-design-6",
+          "description": "Stationery set with brand colors",
+          "imageUrl": "/images/dobs/Artboard 1.png",
+          "imageHint": "stationery design"
+        },
+        {
+          "id": "branding-1-design-7",
+          "description": "Stationery set with brand colors",
+          "imageUrl": "/images/dobs/TGIF.jpg",
+          "imageHint": "stationery design"
+        },
+        {
+          "id": "branding-1-design-8",
+          "description": "Stationery set with brand colors",
+          "imageUrl": "/images/dobs/chef.jpg",
+          "imageHint": "stationery design"
+        },
+        {
+          "id": "branding-1-design-9",
+          "description": "Stationery set with brand colors",
+          "imageUrl": "/images/dobs/tiweruke.png",
+          "imageHint": "stationery design"
+        }
+      ]
+    },
+    {
+      "slug": "Leads-Insurance-Brokers",
+      "title": "Leads Insurance Brokers",
+      "category": "Social Media",
+      "description": "Social Media designs for an insurance broker firm",
+      "longDescription": "This project involved creating captivating visuals for an insurance broker firm. The goal was to achieve consistency of the branding designs across diferent platforms while keeping the message simple and clear.",
+      "coverImage": {
+        "id": "social-1-cover",
+        "description": "Colorful social media post layout",
+        "imageUrl": "/images/lib/lib-cover.jpg",
+        "imageHint": "social media"
+      },
+      "designs": [
+        {
+          "id": "social-1-design-1",
+          "description": "Instagram story template",
+          "imageUrl": "/images/lib/06-06-25.jpg",
+          "imageHint": "instagram story"
+        },
+        {
+          "id": "social-1-design-2",
+          "description": "Facebook ad banner",
+          "imageUrl": "/images/lib/19-05-25.jpg",
+          "imageHint": "facebook ad"
+        },
+        {
+          "id": "social-1-design-3",
+          "description": "Animated GIF for a social campaign",
+          "imageUrl": "/images/lib/23-05-25.jpg",
+          "imageHint": "animated gif"
+        },
+        {
+          "id": "social-1-design-4",
+          "description": "Twitter post design",
+          "imageUrl": "/images/lib/24-03-25.jpg",
+          "imageHint": "twitter post"
+        },
+        {
+          "id": "social-1-design-5",
+          "description": "Twitter post design",
+          "imageUrl": "/images/lib/mon-18-11-24.jpg",
+          "imageHint": "twitter post"
+        },
+        {
+          "id": "social-1-design-6",
+          "description": "Twitter post design",
+          "imageUrl": "/images/lib/30-05-25.jpg",
+          "imageHint": "twitter post"
+        }
+      ]
+    },
+    {
+      "slug": "Zoda-bundles-identity",
+      "title": "Zoda Bundles Branding",
+      "category": "Branding",
+      "description": "Modern and clean brand identity for a technology startup.",
+      "longDescription": "Zoda bundles is a start up providing internet service to its customers. The project include creating a logo and branding materials for the business, so it showcases how the business name will be portrayed in the real world.",
+      "coverImage": {
+        "id": "branding-2-cover",
+        "description": "Geometric branding for a tech company",
+        "imageUrl": "/images/zoda/logo-branding.jpg",
+        "imageHint": "tech branding"
+      },
+      "designs": [
+        {
+          "id": "branding-3-design-1",
+          "description": "App icon concepts",
+          "imageUrl": "/images/zoda/billboard-mockup.jpg",
+          "imageHint": "app icon"
+        },
+        {
+          "id": "branding-3-design-2",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/bottle.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-3",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/t-shirt.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-4",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/store-logo.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-5",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/bag-cloth.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-6",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/t-shirt-2.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-7",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/network-speed.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-8",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/new-value.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-9",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/spreading-joy.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-10",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/real-value.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-11",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/MiFi.jpg",
+          "imageHint": "website design"
+        },
+        {
+          "id": "branding-3-design-12",
+          "description": "Website hero section design",
+          "imageUrl": "/images/zoda/cover.jpg",
+          "imageHint": "website design"
+        }
+      ]
+    },
+
+    {
+      "slug": "Paule-group-identity",
+      "title": "Paule Group Brand Identity",
+      "category": "Branding",
+      "description": "Modern and clean brand identity for a Brand that acts as an umbrella for other smaller brands inside it.",
+      "longDescription": "Paule Group is start up company with the aim of expanding its reach and influence in the market. The branding project focuses on entailing the brand as an umbrella for its sub-brands operating under it, examples include Paule Car Hire, Paule Agency.",
+      "coverImage": {
+        "id": "branding-2-cover",
+        "description": "Branding and Identity for Paule Group",
+        "imageUrl": "/images/paule-group/cover.jpg",
+        "imageHint": "Branding and Identity"
+      },
+      "designs": [
+        {
+          "id": "branding-3-design-1",
+          "description": "logo presentation",
+          "imageUrl": "/images/paule-group/cover.jpg",
+          "imageHint": "logo presentation"
+        },
+        {
+          "id": "branding-3-design-2",
+          "description": "App icon concept",
+          "imageUrl": "/images/paule-group/app.jpg",
+          "imageHint": "logo as an app icon"
+        },
+        {
+          "id": "branding-3-design-3",
+          "description": "merch design",
+          "imageUrl": "/images/paule-group/bag.jpg",
+          "imageHint": "bag merchandise"
+        },
+        {
+          "id": "branding-3-design-4",
+          "description": "Business card design mockup",
+          "imageUrl": "/images/paule-group/bc-2.jpg",
+          "imageHint": "business card design"
+        },
+        {
+          "id": "branding-3-design-5",
+          "description": "Business card design mockup",
+          "imageUrl": "/images/paule-group/bc.jpg",
+          "imageHint": "business card design"
+        },
+        {
+          "id": "branding-3-design-6",
+          "description": "merch design",
+          "imageUrl": "/images/paule-group/black-t.jpg",
+          "imageHint": "t-shirt design"
+        },
+        {
+          "id": "branding-3-design-7",
+          "description": "logo pattern design",
+          "imageUrl": "/images/paule-group/pattern-2.jpg",
+          "imageHint": "logo pattern"
+        },
+        {
+          "id": "branding-3-design-8",
+          "description": "logo color variations",
+          "imageUrl": "/images/paule-group/pres.jpg",
+          "imageHint": "presentaion and variations"
+        },
+        {
+          "id": "branding-3-design-9",
+          "description": "merch design",
+          "imageUrl": "/images/paule-group/white-t.jpg",
+          "imageHint": "merch design"
+        },
+        {
+          "id": "branding-3-design-10",
+          "description": "stationery",
+          "imageUrl": "/images/paule-group/stationery.jpg",
+          "imageHint": "stationery design"
+        },
+        {
+          "id": "branding-3-design-11",
+          "description": "outside signage design",
+          "imageUrl": "/images/paule-group/signboard.jpg",
+          "imageHint": "signboard"
+        },
+        {
+          "id": "branding-3-design-12",
+          "description": "logo design",
+          "imageUrl": "/images/paule-group/black.jpg",
+          "imageHint": "logo design"
+        },
+        {
+          "id": "branding-3-design-12",
+          "description": "logo design",
+          "imageUrl": "/images/paule-group/white.jpg",
+          "imageHint": "logo design"
+        }
+      ]
+    },
+
+    {
+      "slug": "Apokastasis-Ministry",
+      "title": "Apokastasis Ministry & Book launch ",
+      "category": "Branding",
+      "description": "Vibrant and energetic poster series for a book launch.",
+      "longDescription": "This project involved creating a vibrant and energetic poster series for the Apokastasis Ministry book launch. The design direction focused on bold typography clean and modern designs while ensuring that the message is being delivered clearly.",
+      "coverImage": {
+        "id": "poster-2-cover",
+        "description": "Vibrant music festival poster",
+        "imageUrl": "/images/apo/services.jpg",
+        "imageHint": "music poster"
+      },
+      "designs": [
+        {
+          "id": "poster-2-design-1",
+          "description": "Poster design details",
+          "imageUrl": "/images/apo/services.jpg",
+          "imageHint": "poster detail"
+        },
+        {
+          "id": "poster-2-design-2",
+          "description": "Poster in a street mockup",
+          "imageUrl": "/images/apo/CountDown-1.jpg",
+          "imageHint": "poster mockup"
+        },
+        {
+          "id": "poster-2-design-3",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/apo/CountDown-2.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-2-design-4",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/apo/CountDown-3.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-2-design-5",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/apo/CountDown-4.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-2-design-6",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/apo/CountDown-5.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-2-design-7",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/apo/CountDown-Today.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-2-design-8",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/apo/services-landscape.jpg",
+          "imageHint": "event poster"
+        }
+      ]
+    },
+
+    {
+      "slug": "Byte-Brew-Brand-identity",
+      "title": "Byte Brew Brand Identity",
+      "category": "Branding",
+      "description": "Modern and clean brand identity for a Coffee brand company which serves as a solace place for creators, ie designers, developers etc.",
+      "longDescription": "Byte Brew is a coffee spot for creators, a place where designers, developers and other creatives can come together to work, collaborate and share ideas. The branding project focuses on creating a modern and clean brand identity that reflects the brand's mission of being a haven for creativity and innovation.",
+      "coverImage": {
+        "id": "branding-2-cover",
+        "description": "Branding and Identity for Byte Brew",
+        "imageUrl": "/images/bytebrew/cover.jpg",
+        "imageHint": "Branding and Identity"
+      },
+      "designs": [
+        {
+          "id": "branding-3-design-1",
+          "description": "logo presentation",
+          "imageUrl": "/images/bytebrew/cover.jpg",
+          "imageHint": "logo presentation"
+        },
+        {
+          "id": "branding-3-design-2",
+          "description": "logo design process",
+          "imageUrl": "/images/bytebrew/logo-sketch.jpeg",
+          "imageHint": "logo design process"
+        },
+        {
+          "id": "branding-3-design-3",
+          "description": "logo design sketch process ",
+          "imageUrl": "/images/bytebrew/sketch.jpeg",
+          "imageHint": "logo design sketch process"
+        },
+        {
+          "id": "branding-3-design-4",
+          "description": "merch design",
+          "imageUrl": "/images/bytebrew/5.jpg",
+          "imageHint": "t-shirt design"
+        },
+        {
+          "id": "branding-3-design-5",
+          "description": "Totte bag merch design",
+          "imageUrl": "/images/bytebrew/6.jpg",
+          "imageHint": "merch design"
+        },
+        {
+          "id": "branding-3-design-6",
+          "description": "signgage design",
+          "imageUrl": "/images/bytebrew/7.jpg",
+          "imageHint": "signage design"
+        },
+        {
+          "id": "branding-3-design-7",
+          "description": "logo pattern design",
+          "imageUrl": "/images/bytebrew/9.jpg",
+          "imageHint": "logo pattern"
+        },
+        {
+          "id": "branding-3-design-8",
+          "description": "logo color variations",
+          "imageUrl": "/images/bytebrew/pres.jpg",
+          "imageHint": "presentaion and variations"
+        },
+        {
+          "id": "branding-3-design-9",
+          "description": "outside banner",
+          "imageUrl": "/images/bytebrew/4.jpg",
+          "imageHint": "outside street banner design"
+        },
+        {
+          "id": "branding-3-design-10",
+          "description": "Business card design",
+          "imageUrl": "/images/bytebrew/3.jpg",
+          "imageHint": "business card design"
+        },
+        {
+          "id": "branding-3-design-11",
+          "description": "mug cup mockup design",
+          "imageUrl": "/images/bytebrew/8.jpg",
+          "imageHint": "mug cup design"
+        },
+        {
+          "id": "branding-3-design-12",
+          "description": "signboard design",
+          "imageUrl": "/images/bytebrew/Signboard_Mockup_1-1.jpg",
+          "imageHint": "signboard design"
+        }
+      ]
+    },
+
+    {
+      "slug": "raised-for-a-purpose",
+      "title": "RFP Ministry Poster Series",
+      "category": "Posters",
+      "description": "A series of posters for a Ministry.",
+      "longDescription": "This project combines a series of poster designs for a ministry; Raised for a Purpose Ministries. The posters ranges from service posters, birthdays and",
+      "coverImage": {
+        "id": "poster-1-cover",
+        "description": "Minimalist event poster cover",
+        "imageUrl": "/images/rfp/kuhes-special-service-1.jpg",
+        "imageHint": "minimalist poster"
+      },
+      "designs": [
+        {
+          "id": "poster-1-design-1",
+          "description": "Close-up of poster typography",
+          "imageUrl": "/images/rfp/RS-2025.jpg",
+          "imageHint": "typography poster"
+        },
+        {
+          "id": "poster-1-design-2",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/rfp-to-di-world-fv-1.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-3",
+          "description": "Close-up of poster details",
+          "imageUrl": "/images/rfp/Kuhes-COM-FV.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-4",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/hbd-sis-chifundo.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-5",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/kuhes-special-service-1.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-6",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/mwanza.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-7",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/hbd-ps-davie.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-8",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/hbd-brother-william.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-9",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/LunchHourServices-BT-V1.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-10",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/FSC-2025-1.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-11",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/how-to-prepare.jpg",
+          "imageHint": "event poster"
+        },
+        {
+          "id": "poster-1-design-12",
+          "description": "Full view of the event poster",
+          "imageUrl": "/images/rfp/relationship-seminar.jpg",
+          "imageHint": "event poster"
+        }
+      ]
+    },
+
+    {
+      "slug": "Posters-series",
+      "title": "A compilation of Posters and Flyers",
+      "category": "Posters",
+      "description": "A series of various Posters and Flyers",
+      "longDescription": "This project showcases a compilation of various poster and flyer designs created for different clients and purposes. The designs range from minimalist to vibrant styles, each tailored to effectively communicate the intended message and capture the audience's attention.",
+      "coverImage": {
+        "id": "poster-2-cover",
+        "description": "Minimalist poster design for a charity event",
+        "imageUrl": "/images/posters/camera-system.jpg",
+        "imageHint": "charity poster"
+      },
+      "designs": [
+        {
+          "id": "poster-2-design-1",
+          "description": "Poster design featuring a mountain landscape",
+          "imageUrl": "/images/posters/dominion-rebranded-fv-1.jpg",
+          "imageHint": "mountain poster"
+        },
+        {
+          "id": "poster-2-design-2",
+          "description": "Poster design featuring a forest scene",
+          "imageUrl": "/images/posters/bridgette.jpg",
+          "imageHint": "forest poster"
+        },
+        {
+          "id": "poster-2-design-3",
+          "description": "Poster design featuring a river",
+          "imageUrl": "/images/posters/hjk-career-intelligence.jpg",
+          "imageHint": "river poster"
+        },
+        {
+          "id": "poster-2-design-4",
+          "description": "Poster design featuring a desert landscape",
+          "imageUrl": "/images/posters/hbd.jpg",
+          "imageHint": "desert poster"
+        },
+        {
+          "id": "poster-2-design-5",
+          "description": "Poster design featuring an ocean view",
+          "imageUrl": "/images/posters/innotech-1.jpg",
+          "imageHint": "ocean poster"
+        },
+        {
+          "id": "poster-2-design-6",
+          "description": "Poster design featuring a sunset",
+          "imageUrl": "/images/posters/savethedate-a.jpg",
+          "imageHint": "sunset poster"
+        },
+        {
+          "id": "poster-2-design-7",
+          "description": "Poster design featuring wildlife",
+          "imageUrl": "/images/posters/KFBC-Accounting-Services.jpg",
+          "imageHint": "wildlife poster"
+        },
+        {
+          "id": "poster-2-design-8",
+          "description": "Poster design featuring a cityscape",
+          "imageUrl": "/images/posters/flyer-a4-ex.jpg",
+          "imageHint": "cityscape poster"
+        },
+        {
+          "id": "poster-2-design-9",
+          "description": "Poster design featuring a night sky",
+          "imageUrl": "/images/posters/gta-11.jpg",
+          "imageHint": "night sky poster"
+        },
+        {
+          "id": "poster-2-design-10",
+          "description": "Poster design featuring abstract art",
+          "imageUrl": "/images/posters/Sponsor.jpg",
+          "imageHint": "abstract poster"
+        },
+        {
+          "id": "poster-2-design-11",
+          "description": "Poster design featuring geometric shapes",
+          "imageUrl": "/images/posters/MC-Rheetah-f.jpg",
+          "imageHint": "geometric poster"
+        },
+        {
+          "id": "poster-2-design-12",
+          "description": "Poster design featuring typography",
+          "imageUrl": "/images/posters/christie.jpg",
+          "imageHint": "typography poster"
+        },
+
+        {
+          "id": "poster-2-design-25",
+          "description": "Poster design featuring typography",
+          "imageUrl": "/images/posters/2.png",
+          "imageHint": "typography poster"
+        },
+
+        {
+          "id": "poster-2-design-13",
+          "description": "Poster for a church musical event",
+          "imageUrl": "/images/posters/noa-square-fv.jpg",
+          "imageHint": "sunset poster"
+        },
+
+        {
+          "id": "poster-2-design-14",
+          "description": "Flyer design for Chipingu Education Fund",
+          "imageUrl": "/images/posters/chipingu.jpg",
+          "imageHint": "sunset poster"
+        },
+        {
+          "id": "poster-2-design-15",
+          "description": "Poster design for Iphone Series launch",
+          "imageUrl": "/images/posters/camera-system.jpg",
+          "imageHint": "Iphone series poster"
+        },
+        {
+          "id": "poster-2-design-16",
+          "description": "Poster design for a church music concert",
+          "imageUrl": "/images/posters/cover.jpg",
+          "imageHint": "music concert poster"
+        },
+        {
+          "id": "poster-2-design-17",
+          "description": "Poster design for Iphone Series launch",
+          "imageUrl": "/images/posters/ios18-features.jpg",
+          "imageHint": "music concert poster"
+        },
+        {
+          "id": "poster-2-design-18",
+          "description": "Poster design for a church music concert",
+          "imageUrl": "/images/posters/night-of-adoration-fv.jpg",
+          "imageHint": "music concert poster"
+        },
+        {
+          "id": "poster-2-design-19",
+          "description": "Poster design for an EBOOK launch",
+          "imageUrl": "/images/posters/PRE-BOOKING-FV2.png",
+          "imageHint": "EBOOK launch poster"
+        },
+        {
+          "id": "poster-2-design-20",
+          "description": "Poster design for Iphone Series launch",
+          "imageUrl": "/images/posters/power-remaigend.jpg",
+          "imageHint": "Iphone series poster"
+        },
+        {
+          "id": "poster-2-design-21",
+          "description": "Flyer design for SADC Students",
+          "imageUrl": "/images/posters/22.jpg",
+          "imageHint": "SADC Students flyer design"
+        },
+        {
+          "id": "poster-2-design-22",
+          "description": "Flyer design SYGEN's client's website launch",
+          "imageUrl": "/images/posters/33.png",
+          "imageHint": "website launch poster"
+        },
+        {
+          "id": "poster-2-design-23",
+          "description": "Poster design for Iphone Series launch",
+          "imageUrl": "/images/posters/titanium-body.jpg",
+          "imageHint": "Iphone series poster"
+        },
+        {
+          "id": "poster-2-design-24",
+          "description": "Poster design for a church music concert",
+          "imageUrl": "/images/posters/11.png",
+          "imageHint": "music concert poster"
+        }
+      ]
+    },
+
+    {
+      "slug": "Emma-Dental-Surgery-Brand-identity",
+      "title": "Emma Dental Surgery Brand Identity",
+      "category": "Branding",
+      "description": "Modern and clean brand identity for a dental surgery clinic which serves as a solace place for patients.",
+      "longDescription": "Emma Dental Surgery is a dental clinic that focuses on providing a comfortable and welcoming environment for patients. The branding project aims to create a modern and clean brand identity that reflects the clinic's commitment to patient care and comfort.",
+      "coverImage": {
+        "id": "branding-2-cover",
+        "description": "Branding and Identity for Emma Dental Surgery",
+        "imageUrl": "/images/emma/cover.jpg",
+        "imageHint": "Branding and Identity"
+      },
+      "designs": [
+        {
+          "id": "branding-3-design-1",
+          "description": "logo presentation",
+          "imageUrl": "/images/emma/cover.jpg",
+          "imageHint": "logo presentation"
+        },
+        {
+          "id": "branding-3-design-2",
+          "description": "Cap merch design",
+          "imageUrl": "/images/emma/1.jpg",
+          "imageHint": "cap merch design"
+        },
+        {
+          "id": "branding-3-design-3",
+          "description": "Cap merch design",
+          "imageUrl": "/images/emma/2.jpg",
+          "imageHint": "cap merch design"
+        },
+        {
+          "id": "branding-3-design-4",
+          "description": "business card design",
+          "imageUrl": "/images/emma/5.jpg",
+          "imageHint": "business card design"
+        },
+        {
+          "id": "branding-3-design-5",
+          "description": "Totte bag merch design",
+          "imageUrl": "/images/emma/11.jpg",
+          "imageHint": "tote bag design"
+        },
+        {
+          "id": "branding-3-design-6",
+          "description": "merch design",
+          "imageUrl": "/images/emma/7.png",
+          "imageHint": "merch t-shirt design"
+        },
+        {
+          "id": "branding-3-design-7",
+          "description": "merch design",
+          "imageUrl": "/images/emma/8.png",
+          "imageHint": "merch design"
+        },
+        {
+          "id": "branding-3-design-8",
+          "description": "employee id design",
+          "imageUrl": "/images/emma/10.jpg",
+          "imageHint": "employee id design"
+        },
+        {
+          "id": "branding-3-design-9",
+          "description": "bsuiness card design",
+          "imageUrl": "/images/emma/4.jpg",
+          "imageHint": "business card design"
+        },
+        {
+          "id": "branding-3-design-10",
+          "description": "Business card design",
+          "imageUrl": "/images/emma/3.jpg",
+          "imageHint": "business card design"
+        },
+        {
+          "id": "branding-3-design-11",
+          "description": "signgage design",
+          "imageUrl": "/images/emma/13.jpg",
+          "imageHint": "signage design"
+        },
+        {
+          "id": "branding-3-design-12",
+          "description": "Wrist band mockup design",
+          "imageUrl": "/images/emma/12.jpg",
+          "imageHint": "wrist band design"
+        }
+      ]
+    },
+
+    {
+      "slug": "Kuwala-Travel-Limited",
+      "title": "Kuwala Travel Ltd",
+      "category": "Social Media",
+      "description": "Elegant and high social media visuals for Kuwala Travel Ltd.",
+      "longDescription": "Kuwala Travel Limited required elegant and high-end social media captivating visuals for their new various social media campaigns. And we produced a suite of content including carousel posts, story templates, and header graphics that embody the brand's sophisticated aesthetic.",
+      "coverImage": {
+        "id": "social-2-cover",
+        "description": "Elegant social media templates for a fashion brand",
+        "imageUrl": "/images/kuwala/New-Month-September.jpg",
+        "imageHint": "fashion social"
+      },
+      "designs": [
+        {
+          "id": "social-2-design-1",
+          "description": "Carousel post design for Instagram",
+          "imageUrl": "/images/kuwala/New-Month-September.jpg",
+          "imageHint": "carousel post"
+        },
+        {
+          "id": "social-2-design-2",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/kuwala/GueesTheDestination-Paris.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-3",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/kuwala/Kuwala-New-Month-August.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-4",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/kuwala/Ticket-Booking-Steps-2.jpg",
+          "imageHint": "linkedin header"
+        },
+
+        {
+          "id": "social-2-design-5",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/kuwala/New-Month-October.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-6",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/kuwala/Month-End-Fares.jpg",
+          "imageHint": "linkedin header"
+        }
+      ]
+    },
+
+    {
+      "slug": "SmartApps",
+      "title": "Smart Apps Ltd",
+      "category": "Social Media",
+      "description": "Elegant and high social media visuals for Smart Apps Ltd.",
+      "longDescription": "Smart Apps Ltd is a tech brand that provides services like software development and IT consulting to its clients. This project showcases what the brand is all about through visuals",
+      "coverImage": {
+        "id": "social-2-cover",
+        "description": "Elegant social media designs for a tech brand",
+        "imageUrl": "/images/smartapps/Artboard 1.jpg",
+        "imageHint": "tech branding"
+      },
+      "designs": [
+        {
+          "id": "social-2-design-1",
+          "description": "Carousel post design for Instagram",
+          "imageUrl": "/images/smartapps/Artboard 1.jpg",
+          "imageHint": "carousel post"
+        },
+        {
+          "id": "social-2-design-2",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/smartapps/Artboard 2.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-3",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/smartapps/Artboard 5.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-4",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/smartapps/Artboard 7.jpg",
+          "imageHint": "linkedin header"
+        },
+
+        {
+          "id": "social-2-design-5",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/smartapps/happy-mothers-day.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-6",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/smartapps/SmartApps-Spam-Email-1.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-7",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/smartapps/WebDesign-Services.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-8",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/smartapps/Artboard 4.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-9",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/smartapps/SmartApps-New-Month-September.jpg",
+          "imageHint": "linkedin header"
+        }
+      ]
+    },
+
+    {
+      "slug": "petroleum-importers-limited",
+      "title": "Petroleum Importers Ltd",
+      "category": "Social Media",
+      "description": "Elegant and high social media visuals for Petroleum Importers Ltd.",
+      "longDescription": "Petroleum Importers Ltd is a company that specializes in the importation and distribution of petroleum products. They reached out to us to help them with their social media awareness branding and we did just that. ",
+      "coverImage": {
+        "id": "social-2-cover",
+        "description": "Elegant social media designs for a tech brand",
+        "imageUrl": "/images/pil/Events Poster-6-july-1.jpg",
+        "imageHint": "tech branding"
+      },
+      "designs": [
+        {
+          "id": "social-2-design-1",
+          "description": "Carousel post design for Instagram",
+          "imageUrl": "/images/pil/congrats-APM.jpg",
+          "imageHint": "carousel post"
+        },
+        {
+          "id": "social-2-design-2",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/pil/happy-new-year.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-3",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/pil/pil-new-month-nov.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-4",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/pil/world-aids-day.jpg",
+          "imageHint": "linkedin header"
+        },
+
+        {
+          "id": "social-2-design-5",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/pil/merry-christmas.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-2-design-6",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/pil/PIL-welcome-to-the-month-of-August.jpg",
+          "imageHint": "linkedin header"
+        }
+      ]
+    },
+
+    {
+      "slug": "Luteccs-Co-Host",
+      "title": "Luteccs Hosting Company",
+      "category": "Social Media",
+      "description": "Social Media Branding designs for Luteccs Co-Host.",
+      "longDescription": "As a hosting company, Luteccs required elegant and high-end social media captivating visuals for their various social media campaigns. And we produced a provided the services of social media designs branding to ensure that the message is conveyed effectively while maintaing the brand's identity.",
+      "coverImage": {
+        "id": "social-2-cover",
+        "description": "Elegant social media templates for a fashion brand",
+        "imageUrl": "/images/lutecs/visibility.png",
+        "imageHint": "fashion social"
+      },
+      "designs": [
+        {
+          "id": "social-3-design-7",
+          "description": "Carousel post design for Instagram",
+          "imageUrl": "/images/lutecs/bootcamp.jpg",
+          "imageHint": "carousel post"
+        },
+        {
+          "id": "social-3-design-8",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/lutecs/domain-registartion.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-9",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/lutecs/Easy-Payment.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-10",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/lutecs/software-development.png",
+          "imageHint": "linkedin header"
+        },
+
+        {
+          "id": "social-3-design-11",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/lutecs/visibility.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-12",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/lutecs/web-hosting-packages.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-13",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/lutecs/payment-integrationn.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-14",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/lutecs/web-hosting.png",
+          "imageHint": "linkedin header"
+        }
+      ]
+    },
+
+    {
+      "slug": "Paule-car-hire",
+      "title": "Paule Car Hire Designs",
+      "category": "Social Media",
+      "description": "A car Hiring brand.",
+      "longDescription": "Paule car Hire is a car rental company that provides various car hire services to its customers. The project involved creating social media designs that effectively communicate the brand's offerings and attract potential clients. We provided the services of social media design branding to ensure that the message is conveyed effectively while maintaing the brand's identity.",
+      "coverImage": {
+        "id": "social-2-cover",
+        "description": "Elegant social media templates for a fashion brand",
+        "imageUrl": "/images/paule/appreciation.png",
+        "imageHint": "fashion social"
+      },
+      "designs": [
+        {
+          "id": "social-3-design-7",
+          "description": "Carousel post design for Instagram",
+          "imageUrl": "/images/paule/fb&insta-profile.jpg",
+          "imageHint": "carousel post"
+        },
+        {
+          "id": "social-3-design-8",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/paule/destination.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-9",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/paule/appreciation.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-10",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/paule/adventure-awaits.png",
+          "imageHint": "linkedin header"
+        },
+
+        {
+          "id": "social-3-design-33",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/paule/martyrs.png",
+          "imageHint": "linkedin header"
+        },
+
+        {
+          "id": "social-3-design-11",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/paule/paule-world-aids-day.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-12",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/paule/safety first.png",
+          "imageHint": "linkedin header"
+        }
+      ]
+    },
+
+    {
+      "slug": "Tech-Erudition-Malawi",
+      "title": "Tech Erudition Malawi Designs",
+      "category": "Social Media",
+      "description": "A tech education brand.",
+      "longDescription": "Tech Erudition Malawi is an educational initiative focused on providing technology training and resources to individuals in Malawi. The project involved creating social media designs that effectively communicate the brand's offerings and attract potential clients. We provided the services of social media design branding to ensure that the message is conveyed effectively while maintaining the brand's identity.",
+      "coverImage": {
+        "id": "social-2-cover",
+        "description": "Elegant social media templates for a tech brand",
+        "imageUrl": "/images/techeru/5.png",
+        "imageHint": "tech social"
+      },
+      "designs": [
+        {
+          "id": "social-3-design-7",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/techeru/1.jpg",
+          "imageHint": "social media post design"
+        },
+        {
+          "id": "social-3-design-8",
+          "description": "Awareness flyer design",
+          "imageUrl": "/images/techeru/2.png",
+          "imageHint": "Awareness flyer design"
+        },
+        {
+          "id": "social-3-design-9",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/techeru/3.png",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "social-3-design-10",
+          "description": "Awareness flyer design",
+          "imageUrl": "/images/techeru/4.png",
+          "imageHint": "Awareness flyer design"
+        },
+
+        {
+          "id": "social-3-design-33",
+          "description": "Awareness flyer design",
+          "imageUrl": "/images/techeru/4.png",
+          "imageHint": "Awareness flyer design"
+        },
+
+        {
+          "id": "social-3-design-36",
+          "description": "Awareness flyer design",
+          "imageUrl": "/images/techeru/cover.jpg",
+          "imageHint": "Awareness flyer design"
+        },
+
+        {
+          "id": "social-3-design-11",
+          "description": "Awareness flyer design",
+          "imageUrl": "/images/techeru/5.png",
+          "imageHint": "Awareness flyer design"
+        }
+      ]
+    },
+
+    {
+      "slug": "Ima-Auto-Parts",
+      "title": "Ima Auto Parts Designs",
+      "category": "Social Media",
+      "description": "An auto parts brand.",
+      "longDescription": "Ima Auto Parts is a company specializing in providing high-quality auto parts to customers. The project involved creating social media designs that effectively communicate the brand's offerings and attract potential clients. We provided the services of social media design branding to ensure that the message is conveyed effectively while maintaining the brand's identity.",
+      "coverImage": {
+        "id": "social-2-cover",
+        "description": "Elegant social media templates for a tech brand",
+        "imageUrl": "/images/ima/ima-martyrs.png",
+        "imageHint": "social media post design"
+      },
+      "designs": [
+        {
+          "id": "social-3-design-7",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/1.jpg",
+          "imageHint": "social media post design"
+        },
+        {
+          "id": "social-3-design-8",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/2.jpg",
+          "imageHint": "social media post design"
+        },
+        {
+          "id": "social-3-design-9",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/20.jpg",
+          "imageHint": "lsocial media post design"
+        },
+        {
+          "id": "social-3-design-10",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/21.jpg",
+          "imageHint": "social media post design"
+        },
+
+        {
+          "id": "social-3-design-33",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/car-care-tip.jpg",
+          "imageHint": "social media post design"
+        },
+
+        {
+          "id": "social-3-design-36",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/drive-with-confidence.png",
+          "imageHint": "social media post design"
+        },
+
+        {
+          "id": "social-3-design-11",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/fog-awareness.png",
+          "imageHint": "social media post design"
+        },
+        {
+          "id": "social-3-design-12",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/just-arrived.png",
+          "imageHint": "social media post design"
+        },
+        {
+          "id": "social-3-design-13",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/product-list.jpg",
+          "imageHint": "social media post design"
+        },
+        {
+          "id": "social-3-design-14",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/transmission-oils.jpg",
+          "imageHint": "social media post design"
+        },
+
+        {
+          "id": "social-3-design-32",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/coolant.jpg",
+          "imageHint": "social media post design"
+        },
+        {
+          "id": "social-3-design-15",
+          "description": "Flyer design for social media posting",
+          "imageUrl": "/images/ima/merry-christmas.png",
+          "imageHint": "social media post design"
+        }
+      ]
+    },
+
+    {
+      "slug": "LoopMedia",
+      "title": "LoopMedia Brand Identity",
+      "category": "Branding",
+      "description": "Branding and identity for a tech start up.",
+      "longDescription": "Like any other business in the digital age, LoopMedia recognizes the importance of a strong online presence. The project involved creating a logo and branding materials for the business, so it showcases how the business name will be portrayed in the real world.",
+      "coverImage": {
+        "id": "social-2-cover",
+        "description": "Branding and Identity for a tech start up brand",
+        "imageUrl": "/images/loop/cover-2.jpg",
+        "imageHint": "tech branding"
+      },
+      "designs": [
+        {
+          "id": "social-3-design-7",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/cover-2.jpg",
+          "imageHint": "tech branding"
+        },
+        {
+          "id": "social-3-design-8",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/bag.jpg",
+          "imageHint": "tech branding"
+        },
+        {
+          "id": "social-3-design-9",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/bc.jpg",
+          "imageHint": "tech branding"
+        },
+        {
+          "id": "social-3-design-10",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/bottle.jpg",
+          "imageHint": "tech branding"
+        },
+
+        {
+          "id": "social-3-design-11",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/cargo.jpg",
+          "imageHint": "tech branding"
+        },
+        {
+          "id": "social-3-design-12",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/signboard.jpg",
+          "imageHint": "tech branding"
+        },
+        {
+          "id": "social-3-design-13",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/stationery.jpg",
+          "imageHint": "tech branding"
+        },
+        {
+          "id": "social-3-design-14",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/tshirt.jpg",
+          "imageHint": "tech branding"
+        },
+
+        {
+          "id": "social-3-design-15",
+          "description": "tech branding and identity",
+          "imageUrl": "/images/loop/wrist-2.jpg",
+          "imageHint": "tech branding"
+        }
+      ]
+    },
+
+    {
+      "slug": "PrintMedia",
+      "title": "Print Media Designs",
+      "category": "Print Media",
+      "description": "Print Media Designs.",
+      "longDescription": "A compilation of different print media designs ranging from business cards, merchandise and others from different brands.",
+      "coverImage": {
+        "id": "print-2-cover",
+        "description": "Print media designs",
+        "imageUrl": "/images/printmedia/1.jpg",
+        "imageHint": "print media"
+      },
+      "designs": [
+        {
+          "id": "print-2-design-7",
+          "description": "Carousel post design for Instagram",
+          "imageUrl": "/images/loop/bottle.jpg",
+          "imageHint": "carousel post"
+        },
+        {
+          "id": "print-2-design-8",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/1.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-9",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/3.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-10",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/7.jpg",
+          "imageHint": "linkedin header"
+        },
+
+        {
+          "id": "print-2-design-11",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/14.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-12",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/17.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-13",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/19.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-14",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/22.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-15",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/23.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-16",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/mockup.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-17",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/mockup-2.jpg",
+          "imageHint": "linkedin header"
+        },
+        {
+          "id": "print-2-design-18",
+          "description": "merch design",
+          "imageUrl": "/images/printmedia/24.jpg",
+          "imageHint": "print media"
+        },
+        {
+          "id": "print-2-design-19",
+          "description": "LinkedIn article header graphic",
+          "imageUrl": "/images/printmedia/29.jpg",
+          "imageHint": "print media"
+        },
+        {
+          "id": "print-2-design-20",
+          "description": "merch design",
+          "imageUrl": "/images/printmedia/25.jpg",
+          "imageHint": "print media"
+        },
+        {
+          "id": "print-2-design-21",
+          "description": "merch design",
+          "imageUrl": "/images/printmedia/26.jpg",
+          "imageHint": "print media"
+        },
+        {
+          "id": "print-2-design-22",
+          "description": "merch design",
+          "imageUrl": "/images/printmedia/27.jpg",
+          "imageHint": "print media"
+        },
+        {
+          "id": "print-2-design-23",
+          "description": "merch design",
+          "imageUrl": "/images/printmedia/28.jpg",
+          "imageHint": "print media"
+        }
+      ]
+    }
+  ]
+}
